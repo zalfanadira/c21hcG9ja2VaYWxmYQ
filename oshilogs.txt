@@ -12,43 +12,45 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Zalfa =====
-[1]Zalfa       |16:12:57 | 11-12-2026| login OK @myzalfaa | score=4400 rank=1222
-[1]Zalfa       |16:12:57 | 11-12-2026| serverTime=2026-12-11T16:12:57.000Z local=2026-12-11T16:12:57.741Z
+[1]Zalfa       |15:28:56 | 12-12-2026| login OK @myzalfaa | score=4460 rank=1145
+[1]Zalfa       |15:28:56 | 12-12-2026| serverTime=2026-12-12T15:28:55.000Z local=2026-12-12T15:28:56.153Z
 --> [1]Zalfa menjalankan: Claim Daily
-[1]Zalfa       |16:13:00 | 11-12-2026| daily: OK +10 poin score=4410
---> [1]Zalfa menjalankan: Auto All Tasks (5 pending)
-[1]Zalfa       |16:13:02 | 11-12-2026| [1/5] 401d2268 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"401d2268-2f39-4e82-94be-4a2ccc5923ba","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213134013941903 | proof=https://x.com/myzalfaa/status/2131421693965426925
-[1]Zalfa       |16:13:02 | 11-12-2026| delay 10s...
-[1]Zalfa       |16:13:15 | 11-12-2026| [2/5] 23c50faa (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"401d2268-2f39-4e82-94be-4a2ccc5923ba","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213134013941903 | proof=https://x.com/myzalfaa/status/2131421476260193699
-[1]Zalfa       |16:13:15 | 11-12-2026| delay 10s...
-[1]Zalfa       |16:13:27 | 11-12-2026| [3/5] c219f785 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"401d2268-2f39-4e82-94be-4a2ccc5923ba","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213134013941903 | proof=https://x.com/myzalfaa/status/2131421732590153693
-[1]Zalfa       |16:13:27 | 11-12-2026| delay 10s...
-[1]Zalfa       |16:13:40 | 11-12-2026| [4/5] aeefe01a (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"401d2268-2f39-4e82-94be-4a2ccc5923ba","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213134013941903 | proof=https://x.com/myzalfaa/status/2131421893855802660
-[1]Zalfa       |16:13:40 | 11-12-2026| delay 10s...
-[1]Zalfa       |16:13:53 | 11-12-2026| [5/5] 820ce704 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"401d2268-2f39-4e82-94be-4a2ccc5923ba","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213134013941903 | proof=https://x.com/myzalfaa/status/2131421923163273441
-[1]Zalfa       |16:13:53 | 11-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Zalfa       |16:13:56 | 11-12-2026| [1/1] 401d2268 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"401d2268-2f39-4e82-94be-4a2ccc5923ba","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2131340139419033 | proof=https://x.com/myzalfaa/status/2131421618900698468
+[1]Zalfa       |15:28:58 | 12-12-2026| daily: OK +10 poin score=4470
+--> [1]Zalfa menjalankan: Auto All Tasks (6 pending)
+[1]Zalfa       |15:29:02 | 12-12-2026| [1/6] f1ce7e3e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"f1ce7e3e-23a8-4147-8848-7326122a06e8","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213177025460715 | proof=https://x.com/myzalfaa/status/2131772867879258001
+[1]Zalfa       |15:29:02 | 12-12-2026| delay 10s...
+[1]Zalfa       |15:29:14 | 12-12-2026| [2/6] 85cf0b4f (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"f1ce7e3e-23a8-4147-8848-7326122a06e8","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213177025460715 | proof=https://x.com/myzalfaa/status/2131772974439044223
+[1]Zalfa       |15:29:14 | 12-12-2026| delay 10s...
+[1]Zalfa       |15:29:29 | 12-12-2026| [3/6] 25db5148 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"f1ce7e3e-23a8-4147-8848-7326122a06e8","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213177025460715 | proof=https://x.com/myzalfaa/status/2131773085290486601
+[1]Zalfa       |15:29:29 | 12-12-2026| delay 10s...
+[1]Zalfa       |15:29:42 | 12-12-2026| [4/6] c2210f9a (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"f1ce7e3e-23a8-4147-8848-7326122a06e8","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213177025460715 | proof=https://x.com/myzalfaa/status/2131772852426240974
+[1]Zalfa       |15:29:42 | 12-12-2026| delay 10s...
+[1]Zalfa       |15:29:56 | 12-12-2026| [5/6] 5aa2fdb3 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"f1ce7e3e-23a8-4147-8848-7326122a06e8","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213177025460715 | proof=https://x.com/myzalfaa/status/2131773159756809149
+[1]Zalfa       |15:29:56 | 12-12-2026| delay 10s...
+[1]Zalfa       |15:30:09 | 12-12-2026| [6/6] c5dff9c5 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"f1ce7e3e-23a8-4147-8848-7326122a06e8","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213177025460715 | proof=https://x.com/myzalfaa/status/2131772980691008931
+[1]Zalfa       |15:30:09 | 12-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Zalfa       |15:30:12 | 12-12-2026| [1/1] f1ce7e3e (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"f1ce7e3e-23a8-4147-8848-7326122a06e8","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2131770254607159 | proof=https://x.com/myzalfaa/status/2131773311865976755
 --> [1]Zalfa menjalankan: Watch Anime
-[1]Zalfa       |16:13:56 | 11-12-2026| watch: semua video sudah completed
+[1]Zalfa       |15:30:13 | 12-12-2026| watch: semua video sudah completed
 --> [1]Zalfa menjalankan: Read Article
-[1]Zalfa       |16:13:57 | 11-12-2026| news: 38/38 artikel selesai dibaca
-[1]Zalfa       |16:13:59 | 11-12-2026| mint eligibility: {"userId":"1825924623931944969","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@myzalfaa","status":"submitted","revision":"2d8321c9-9822-43d5-9218-19c6850661d5"
-[1]Zalfa       |16:13:59 | 11-12-2026| news: semua artikel sudah dibaca
+[1]Zalfa       |15:30:14 | 12-12-2026| news: 38/38 artikel selesai dibaca
+[1]Zalfa       |15:30:16 | 12-12-2026| mint eligibility: {"userId":"1825924623931944969","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@myzalfaa","status":"submitted","revision":"2d8321c9-9822-43d5-9218-19c6850661d5"
+[1]Zalfa       |15:30:16 | 12-12-2026| news: semua artikel sudah dibaca
 --> [1]Zalfa menjalankan: Quiz Anime
 --> [1]Zalfa menjalankan: Music Missions (realtime, bisa lama!)
-[1]Zalfa       |16:14:01 | 11-12-2026| music: kedua misi sudah tercapai, stop
-[1]Zalfa       |16:14:01 | 11-12-2026| mission music-listens-10: sudah diklaim
-[1]Zalfa       |16:14:01 | 11-12-2026| mission music-minutes-30: sudah diklaim
-[1]Zalfa       |16:14:01 | 11-12-2026| mission anime-completed-3: sudah diklaim
+[1]Zalfa       |15:30:17 | 12-12-2026| music: kedua misi sudah tercapai, stop
+[1]Zalfa       |15:30:17 | 12-12-2026| mission music-listens-10: sudah diklaim
+[1]Zalfa       |15:30:17 | 12-12-2026| mission music-minutes-30: sudah diklaim
+[1]Zalfa       |15:30:17 | 12-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Zalfa menjalankan: Claim Missions
-[1]Zalfa       |16:14:02 | 11-12-2026| mission music-listens-10: sudah diklaim
-[1]Zalfa       |16:14:02 | 11-12-2026| mission music-minutes-30: sudah diklaim
-[1]Zalfa       |16:14:02 | 11-12-2026| mission anime-completed-3: sudah diklaim
+[1]Zalfa       |15:30:17 | 12-12-2026| mission music-listens-10: sudah diklaim
+[1]Zalfa       |15:30:17 | 12-12-2026| mission music-minutes-30: sudah diklaim
+[1]Zalfa       |15:30:17 | 12-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Zalfa menjalankan: Check Eligibility
 
 --- eligibility [1]Zalfa ---
-  @myzalfaa | score=4400 rank=1222
-  tasks    [######--------------] 2/7
+  @myzalfaa | score=4460 rank=1145
+  tasks    [#####---------------] 2/8
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -59,17 +61,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Zalfa menjalankan: Read Manga
-[1]Zalfa       |16:14:06 | 11-12-2026| manga: 0/13 chapter belum completed
+[1]Zalfa       |15:30:22 | 12-12-2026| manga: 0/13 chapter belum completed
 --> [1]Zalfa menjalankan: Get Gift
-[1]Zalfa       |16:14:09 | 11-12-2026| gift: 3/12 belum diterima
-[1]Zalfa       |16:14:10 | 11-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Zalfa       |16:14:13 | 11-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Zalfa       |16:14:16 | 11-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Zalfa       |15:30:25 | 12-12-2026| gift: 3/12 belum diterima
+[1]Zalfa       |15:30:27 | 12-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Zalfa       |15:30:30 | 12-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Zalfa       |15:30:33 | 12-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Zalfa menjalankan: Setup Profile
-[1]Zalfa       |16:14:19 | 11-12-2026| profile: bio="https://x.com/myzalfaa" fav=kagura rewardAt=1791690823
-[1]Zalfa       |16:14:19 | 11-12-2026| profile: bonus sudah diklaim, skip
+[1]Zalfa       |15:30:36 | 12-12-2026| profile: bio="https://x.com/myzalfaa" fav=kagura rewardAt=1791690823
+[1]Zalfa       |15:30:36 | 12-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Zalfa menjalankan: Bind Wallet
-[1]Zalfa       |16:14:19 | 11-12-2026| wallet: sudah terikat 59KPwsLaTW... (solana)
+[1]Zalfa       |15:30:37 | 12-12-2026| wallet: sudah terikat 59KPwsLaTW... (solana)
 
 == RINGKASAN ==
-- Zalfa: daily=claimed | tasks OK 6/6 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Zalfa: daily=claimed | tasks OK 7/7 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
